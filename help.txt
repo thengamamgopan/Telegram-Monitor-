@@ -1,0 +1,16 @@
+python3 -m venv venv
+source venv/bin/activate
+pip install -r requirements.txt
+
+
+# Terminal 1
+source venv/bin/activate
+python server.py
+
+# Terminal 2
+source venv/bin/activate
+export API_ID=your_api_id
+export API_HASH=your_api_hash
+
+
+
